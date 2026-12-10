@@ -18,5 +18,5 @@ class Rect(var pos: Vec2, var size: Vec2) {
     }
 
     override fun toString() =
-        "Rect($pos.x, $pos.y, $size.x, $size.y)"
+        "Rect(${pos.x}, ${pos.y}, ${size.x}, ${size.y})"
 }
